@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1017444118029",
+    "project_id": "cookingbook-aa911",
+    "storage_bucket": "cookingbook-aa911.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017444118029:android:fad762ce7a80c1bb05af44",
+        "android_client_info": {
+          "package_name": "com.example.apprecetas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1017444118029-vkn5vr0o82rio3prnk7b2gousjeaiqjj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt8snzLWADZQVyg1l8szsNgOCqYm9BSBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1017444118029-vkn5vr0o82rio3prnk7b2gousjeaiqjj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
